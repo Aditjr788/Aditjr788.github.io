@@ -1,230 +1,220 @@
 <!doctype html>
 <html lang="id">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Portfolio - Aditya Pratama Putra</title>
-    <link
-      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
-      rel="stylesheet"
-    />
-    <link
-      rel="stylesheet"
-      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
-    />
-    <link href="css/style.css" rel="stylesheet" />
-  </head>
-  <body>
-    <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
-      <div class="container">
-        <a class="navbar-brand" href="index.html"
-          >Portfolio<span class="text-accent">.</span></a
-        >
-        <button
-          class="navbar-toggler"
-          type="button"
-          data-bs-toggle="collapse"
-          data-bs-target="#navbarNav"
-        >
-          <span class="navbar-toggler-icon"></span>
-        </button>
-        <div class="collapse navbar-collapse" id="navbarNav">
-          <ul class="navbar-nav ms-auto">
-            <li class="nav-item">
-              <a class="nav-link active" href="index.html">Beranda</a>
-            </li>
-            <li class="nav-item">
-              <a class="nav-link" href="portfolio.html">Portfolio</a>
-            </li>
-            <li class="nav-item">
-              <a class="nav-link" href="prestasi.html">Prestasi</a>
-            </li>
-            <li class="nav-item">
-              <a class="nav-link" href="contact.html">Contact</a>
-            </li>
-          </ul>
-        </div>
-      </div>
-    </nav>
-
-    <header class="jumbotron animate-on-scroll">
-      <div class="container">
-        <div class="profile-img-container">
-          <img
-            src="img/WhatsApp Image 2025-07-11 at 22.46.51_b7ef262f.jpg"
-            alt="Foto Profil"
-            class="profile-img"
-          />
-        </div>
-        <h1 class="custom-display-4">
-          <span class="text-gradient">ADITYA PRATAMA PUTRA</span>
-        </h1>
-        <p class="custom-lead text-muted-custom">
-          Mahasiswa Sistem Informasi | Tech Enthusiast
-        </p>
-
-        <div class="mt-4">
-          <a href="portfolio.html" class="btn btn-primary me-2">Lihat Karya</a>
-          <a href="contact.html" class="btn btn-outline-dark">Hubungi Saya</a>
-        </div>
-      </div>
-    </header>
-
-    <section id="tentang-saya" class="py-5">
-      <div class="container">
-        <div class="row justify-content-center animate-on-scroll">
-          <div class="col-lg-10">
-            <div class="card">
-              <div class="card-body text-center p-5">
-                <h2 class="card-title mb-3">Tentang Saya</h2>
-                <hr class="section-title-hr" />
-                <p class="card-text text-muted-custom lead">
-                  Saya adalah Mahasiswa Sistem Informasi yang bersemangat dalam
-                  mempelajari bidang pengembangan web Frontend. Dengan
-                  pengetahuan dasar pemrograman dan analisis data, saya terus
-                  mengembangkan kemampuan untuk memahami desain antarmuka dan
-                  pengalaman pengguna (UI/UX).
-                </p>
-              </div>
-            </div>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Aditya Pratama Putra — Portofolio</title>
+  <meta name="description" content="Portofolio Aditya Pratama Putra, mahasiswa Sistem Informasi Universitas Singaperbangsa Karawang. Jelajahi proyek aplikasi desktop, web, dan pemrosesan data.">
+  <link rel="icon" href="adit.svg">
+  <link rel="stylesheet" href="style.css">
+  <script src="main.js" defer></script>
+</head>
+<body id="beranda">
+  <svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="mail" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"><rect x="2" y="4.5" width="20" height="15" rx="3"/><path d="m3 6 9 7 9-7"/></symbol>
+    <symbol id="github" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .8a11.5 11.5 0 0 0-3.64 22.41c.58.11.79-.25.79-.55v-2.14c-3.2.7-3.87-1.36-3.87-1.36-.52-1.33-1.28-1.69-1.28-1.69-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.19 1.76 1.19 1.03 1.76 2.7 1.25 3.36.95.11-.74.4-1.25.73-1.54-2.55-.29-5.23-1.28-5.23-5.69 0-1.26.45-2.29 1.18-3.1-.12-.29-.51-1.46.11-3.04 0 0 .96-.31 3.16 1.18a10.97 10.97 0 0 1 5.76 0c2.2-1.49 3.16-1.18 3.16-1.18.62 1.58.23 2.75.11 3.04.73.81 1.18 1.84 1.18 3.1 0 4.42-2.69 5.39-5.25 5.68.41.36.78 1.06.78 2.14v3.16c0 .31.21.67.79.56A11.5 11.5 0 0 0 12 .8Z"/></symbol>
+    <symbol id="linkedin" viewBox="0 0 24 24" fill="currentColor"><path fill-rule="evenodd" d="M3.2 1h17.6A2.2 2.2 0 0 1 23 3.2v17.6a2.2 2.2 0 0 1-2.2 2.2H3.2A2.2 2.2 0 0 1 1 20.8V3.2A2.2 2.2 0 0 1 3.2 1ZM4.4 9.2V20h3.3V9.2zm1.65-5.4a1.94 1.94 0 1 0 0 3.88 1.94 1.94 0 0 0 0-3.88ZM10 9.2V20h3.35v-5.35c0-1.43.27-2.84 2.06-2.84 1.77 0 1.79 1.65 1.79 2.94V20h3.35v-5.93c0-2.92-.63-5.14-4.03-5.14-1.62 0-2.72.89-3.17 1.74V9.2Z"/></symbol>
+    <symbol id="grid" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.1" fill="none"><rect x="3" y="3" width="7" height="7" rx="1.4"/><rect x="14" y="3" width="7" height="7" rx="1.4"/><rect x="3" y="14" width="7" height="7" rx="1.4"/><rect x="14" y="14" width="7" height="7" rx="1.4"/></symbol>
+  </svg>
+  <header>
+    <div class="wrap top">
+      <a class="brand" href="#beranda" aria-label="Aditya, beranda"><img src="adit.svg" width="41" height="41" alt="">Aditya<span>.</span></a>
+      <nav aria-label="Navigasi utama">
+        <a href="#beranda" aria-current="location">Beranda</a>
+        <a href="#proyek">Proyek</a>
+        <a href="#tentang">Tentang</a>
+      </nav>
+      <a class="btn dark" href="#kontak"><svg aria-hidden="true"><use href="#mail"/></svg>Hubungi Saya</a>
+    </div>
+  </header>
+  <main>
+    <div class="hero">
+      <div class="wrap intro">
+        <div class="bio">
+          <p class="hello"><img src="halo.svg" width="34" height="34" alt="">Halo, saya</p>
+          <h1>Aditya<br>Pratama <span>Putra<svg viewBox="0 0 240 22" preserveAspectRatio="none" aria-hidden="true"><path d="M4 14Q95 -4 230 4L238 9Q111 8 8 21Z"/><path d="M42 18Q125 7 213 12L225 16Q132 13 53 22Z"/></svg></span>.</h1>
+          <p class="education">Mahasiswa semester 7 <strong>Sistem Informasi</strong> di <br>Universitas Singaperbangsa Karawang.</p>
+          <div class="actions">
+            <a class="btn primary" href="#proyek"><svg aria-hidden="true"><use href="#grid"/></svg>Lihat Proyek</a>
+            <a class="social" href="https://github.com/Aditjr788" aria-label="Profil GitHub Aditya" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#github"/></svg></a>
+            <a class="social" href="https://www.linkedin.com/in/aditya-pratama-putra-b40611201/" aria-label="Profil LinkedIn Aditya" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#linkedin"/></svg></a>
           </div>
         </div>
+        <svg class="portrait" viewBox="-315 -95 1630 1630" role="img" aria-label="Foto Aditya Pratama Putra">
+          <defs>
+            <clipPath id="frame"><circle cx="500" cy="817" r="632"/><rect x="215" y="0" width="570" height="480"/></clipPath>
+            <path id="person" d="M105 1450L170 1210Q95 1200 90 1135Q70 1090 99 1015Q71 984 86 947Q75 901 104 812Q100 792 126 775Q116 752 133 738Q154 665 202 661L240 651Q267 629 283 639Q316 626 348 626L369 613Q394 568 410 568L409 506Q395 479 373 442Q344 440 340 352L345 347Q320 333 316 280Q305 217 378 158Q431 110 490 122Q514 98 556 113Q646 140 684 198Q718 248 683 345Q690 361 671 408Q655 442 634 437L618 478Q608 515 611 575Q619 559 658 624Q783 675 820 675Q859 685 886 757Q908 789 896 860Q916 905 906 944Q922 1082 866 1234Q849 1268 801 1278L836 1460Z"/>
+            <clipPath id="cutout"><use href="#person"/></clipPath>
+            <pattern id="dots" width="25" height="25" patternUnits="userSpaceOnUse"><circle cx="12" cy="12" r="4.3" fill="#171717"/></pattern>
+            <path id="star" d="M0-93Q8-10 77 0Q9 9 0 93Q-10 9-77 0Q-8-10 0-93Z"/>
+          </defs>
+          <circle cx="500" cy="817" r="632" fill="var(--coral)"/>
+          <path fill="url(#dots)" opacity=".6" d="M743 1411Q1137 1022 1004 535Q1194 780 1320 1242Z" clip-path="url(#frame)"/>
+          <ellipse cx="494" cy="814" rx="790" ry="261" transform="rotate(-22 494 814)" fill="none" stroke="#171717" stroke-width="6"/>
+          <g clip-path="url(#frame)">
+            <use href="#person" fill="white" stroke="white" stroke-width="43" stroke-linejoin="round"/>
+            <image href="aditya.jpg" x="-800" y="-500" width="2592" height="3887" preserveAspectRatio="none" clip-path="url(#cutout)" style="filter:grayscale(1) contrast(1.12)"/>
+          </g>
+          <g fill="#171717">
+            <use href="#star" transform="translate(1017 245) rotate(10) scale(1.22)"/>
+            <use href="#star" transform="translate(1154 130) scale(.52)"/>
+            <use href="#star" transform="translate(1080 1260) rotate(-7) scale(.66)"/>
+            <circle cx="1143" cy="407" r="20"/>
+          </g>
+          <g fill="none" stroke="#171717" stroke-linecap="round" stroke-width="18">
+            <path d="M63 331L-58 274M139 263L64 142M235 218L226 114"/>
+          </g>
+          <g transform="translate(-53 1146) rotate(-12)">
+            <rect x="-127" y="-94" width="282" height="208" rx="46" fill="#171717"/>
+            <rect x="-140" y="-110" width="282" height="208" rx="46" fill="#fff" stroke="#171717" stroke-width="9"/>
+            <path d="M-59-44L-103-7L-59 29M59-44L103-7L59 29M19-64L-19 52" fill="none" stroke="#171717" stroke-width="20" stroke-linecap="round" stroke-linejoin="round"/>
+          </g>
+        </svg>
       </div>
+    </div>
+
+    <section class="wrap projects" id="proyek" aria-labelledby="project-heading">
+      <h2 id="project-heading">Proyek Pilihan<svg viewBox="0 0 45 42" aria-hidden="true"><path d="m6 23 2-18m9 23L30 9m-6 27 17-6" stroke="var(--coral)" stroke-width="6" stroke-linecap="round"/></svg></h2>
+      <div class="cards">
+        <article id="library">
+          <img src="library.svg" alt="" width="320" height="200">
+          <h3>MyLibrary</h3>
+          <p>Pengelolaan koleksi buku dan kartu anggota perpustakaan.</p>
+          <p class="stack">Java Swing · MySQL</p>
+          <button type="button" aria-haspopup="dialog" aria-label="Lihat aplikasi MyLibrary">Lihat aplikasi</button>
+          <template>
+            <p>Petugas dapat mencari dan mengubah data buku, mengelola keanggotaan, serta mencetak kartu anggota.</p>
+            <a href="https://github.com/Ndii21/SISTEM-INFORMASI-PERPUSTAKAAN---2025">GitHub</a>
+          </template>
+        </article>
+        <article id="mari">
+          <img src="marimaca.svg" alt="" width="320" height="200">
+          <h3>MariMaca</h3>
+          <p>Aplikasi desktop untuk kunjungan dan peminjaman buku.</p>
+          <p class="stack">Java Swing · MySQL</p>
+          <button type="button" aria-haspopup="dialog" aria-label="Lihat aplikasi MariMaca">Lihat aplikasi</button>
+          <template>
+            <p>Anggota bisa memeriksa status pinjaman dan tanggal jatuh tempo, lalu mencari buku berdasarkan judul atau jenisnya.</p>
+            <a href="https://github.com/Aditjr788/PBO-UAS">GitHub</a>
+          </template>
+        </article>
+        <article id="opon">
+          <img src="booking.svg" alt="" width="320" height="200">
+          <h3>Booking Opon</h3>
+          <p>Kalender pemesanan tempat untuk kegiatan di belakang Gedung Opon.</p>
+          <p class="stack">PHP · MySQL</p>
+          <button type="button" aria-haspopup="dialog" aria-label="Lihat aplikasi Booking Opon">Lihat aplikasi</button>
+          <template>
+            <p>Pengguna memilih tanggal, memeriksa jadwal yang sudah terisi, dan mengelola pesanan lewat halaman riwayat.</p>
+            <a href="https://github.com/Aditjr788/Project-RPL">GitHub</a>
+          </template>
+        </article>
+        <article id="mojo">
+          <img src="mojo.svg" alt="" width="320" height="200">
+          <h3>Pipeline Mojo</h3>
+          <p>Webhook untuk mengenali topik teks saat data mengalir dari simulator API.</p>
+          <p class="stack">Mojo · HTTP · oha</p>
+          <button type="button" aria-haspopup="dialog" aria-label="Coba simulasi Pipeline Mojo">Coba simulasi</button>
+          <template>
+            <p>Webhook Mojo membaca teks dari simulator API, menentukan topiknya berdasarkan aturan, lalu mengirim hasilnya lewat HTTP.</p>
+            <a href="pipeline-mojo.pdf">Baca laporan (PDF)</a>
+          </template>
+        </article>
+      </div>
+      <aside class="soon">
+        <img src="soon.svg" width="104" height="84" alt="">
+        <h3>Proyek berikutnya</h3>
+        <span>Segera hadir</span>
+      </aside>
     </section>
 
-    <section id="keahlian" class="py-5">
-      <div class="container">
-        <div class="text-center mb-5 animate-on-scroll">
-          <h2>Keahlian</h2>
-          <hr class="section-title-hr" />
-          <p class="text-muted-custom">Stack teknologi yang saya gunakan.</p>
-        </div>
-
-        <div class="row g-4 justify-content-center">
-          <div class="col-md-6 col-lg-5 animate-on-scroll">
-            <div class="card h-100">
-              <div class="card-body p-4">
-                <div class="text-center mb-4">
-                  <div class="icon-box-accent mx-auto">
-                    <i class="fas fa-code"></i>
-                  </div>
-                  <h3 class="card-title h4">Hard Skills</h3>
-                </div>
-
-                <div class="mb-4">
-                  <div class="d-flex justify-content-between mb-2">
-                    <span class="fw-bold small">HTML/CSS</span>
-                    <span class="text-accent small">Dasar</span>
-                  </div>
-                  <div class="progress">
-                    <div class="progress-bar" style="width: 30%"></div>
-                  </div>
-                </div>
-                <div class="mb-4">
-                  <div class="d-flex justify-content-between mb-2">
-                    <span class="fw-bold small">C/C++</span>
-                    <span class="text-accent small">Dasar</span>
-                  </div>
-                  <div class="progress">
-                    <div class="progress-bar" style="width: 27%"></div>
-                  </div>
-                </div>
-                <div class="mb-4">
-                  <div class="d-flex justify-content-between mb-2">
-                    <span class="fw-bold small">Bootstrap</span>
-                    <span class="text-accent small">Menengah</span>
-                  </div>
-                  <div class="progress">
-                    <div class="progress-bar" style="width: 40%"></div>
-                  </div>
-                </div>
-                <div class="mb-4">
-                  <div class="d-flex justify-content-between mb-2">
-                    <span class="fw-bold small">Python</span>
-                    <span class="text-accent small">Dasar</span>
-                  </div>
-                  <div class="progress">
-                    <div class="progress-bar" style="width: 30%"></div>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-
-          <div class="col-md-6 col-lg-5 animate-on-scroll">
-            <div class="card h-100">
-              <div class="card-body p-4">
-                <div class="text-center mb-4">
-                  <div class="icon-box-accent mx-auto">
-                    <i class="fas fa-brain"></i>
-                  </div>
-                  <h3 class="card-title h4">Soft Skills</h3>
-                </div>
-
-                <div class="mb-4">
-                  <div class="d-flex justify-content-between mb-2">
-                    <span class="fw-bold small">Komunikasi</span>
-                    <span class="text-accent small">Menengah</span>
-                  </div>
-                  <div class="progress">
-                    <div class="progress-bar" style="width: 47%"></div>
-                  </div>
-                </div>
-                <div class="mb-4">
-                  <div class="d-flex justify-content-between mb-2">
-                    <span class="fw-bold small">Kerja Tim</span>
-                    <span class="text-accent small">Baik</span>
-                  </div>
-                  <div class="progress">
-                    <div class="progress-bar" style="width: 62%"></div>
-                  </div>
-                </div>
-                <div class="mb-4">
-                  <div class="d-flex justify-content-between mb-2">
-                    <span class="fw-bold small">Problem Solving</span>
-                    <span class="text-accent small">Baik</span>
-                  </div>
-                  <div class="progress">
-                    <div class="progress-bar" style="width: 74%"></div>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
+    <section class="about" id="tentang" aria-labelledby="about-heading">
+      <div class="wrap split">
+        <h2 id="about-heading">Tentang Saya</h2>
+        <div><p>Saya tertarik pada desain antarmuka dan pengembangan web. Saat membuat aplikasi, saya mulai dari tugas yang ingin diselesaikan pengguna, seperti mencari buku atau memilih jadwal kegiatan.</p>
+        <p>Dalam proyek kuliah, saya belajar merancang antarmuka, menghubungkannya dengan basis data, dan menguji cara server menangani beberapa permintaan sekaligus.</p></div>
       </div>
     </section>
-
-    <footer class="footer">
-      <div class="container text-center">
-        <div class="social-icons mb-4">
-          <a href="https://github.com/Aditjr788" target="_blank"
-            ><i class="fab fa-github"></i
-          ></a>
-          <a
-            href="https://www.linkedin.com/in/aditya-pratama-putra-b40611201"
-            target="_blank"
-            ><i class="fab fa-linkedin-in"></i
-          ></a>
-          <a href="https://www.instagram.com/adytptr_" target="_blank"
-            ><i class="fab fa-instagram"></i
-          ></a>
-          <a href="mailto:aditjr788@gmail.com"
-            ><i class="fas fa-envelope"></i
-          ></a>
-        </div>
-        <p class="mb-0 small text-muted-custom">
-          &copy; <span id="currentYear"></span> Portfolio - Aditya Pratama
-          Putra.
-        </p>
+  </main>
+  <footer id="kontak">
+    <div class="wrap split">
+      <h2>Hubungi Saya</h2>
+      <a href="mailto:aditjr788@gmail.com"><svg aria-hidden="true"><use href="#mail"/></svg>aditjr788@gmail.com</a>
+    </div>
+  </footer>
+  <dialog aria-labelledby="judul">
+    <div class="viewer-head">
+      <h2 id="judul"></h2>
+      <form method="dialog"><button aria-label="Tutup detail" autofocus>×</button></form>
+    </div>
+    <div class="viewer">
+      <div class="views" role="group" aria-label="Pilihan tampilan"></div>
+      <div id="screen"></div>
+      <div id="isi"></div>
+    </div>
+  </dialog>
+  <template id="gallery">
+    <div class="canvas" tabindex="0" role="region" aria-label="Tampilan aplikasi">
+      <img alt="">
+    </div>
+    <div class="caption">
+      <span></span>
+      <button type="button" aria-pressed="false">Perbesar</button>
+    </div>
+  </template>
+  <template id="catalog">
+    <div class="demo">
+      <h3></h3>
+      <div class="tools">
+        <input type="search" placeholder="Cari judul atau penulis" aria-label="Cari judul atau penulis">
+        <label><input type="checkbox"> Hanya yang tersedia</label>
       </div>
-    </footer>
-
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
-    <script src="js/script.js"></script>
-    <script>
-      document.getElementById("currentYear").textContent =
-        new Date().getFullYear();
-    </script>
-  </body>
+      <form class="add-book">
+        <input name="title" aria-label="Judul buku" placeholder="Judul buku baru" required maxlength="60" pattern=".*\S.*">
+        <input name="author" aria-label="Nama penulis" placeholder="Penulis" required maxlength="45" pattern=".*\S.*">
+        <button>Tambah buku</button>
+      </form>
+      <p role="status"></p>
+      <table><thead><tr><th>Judul</th><th>Penulis</th><th>Status</th></tr></thead><tbody></tbody></table>
+    </div>
+  </template>
+  <template id="schedule">
+    <div class="demo">
+      <h3>Pemesanan tempat</h3>
+      <form>
+        <label>Tanggal<input type="date" name="day" required></label>
+        <label>Kegiatan<input name="activity" required maxlength="50" placeholder="Rapat panitia" pattern=".*\S.*"></label>
+        <label>Mulai<input type="time" name="start" value="09:00" required></label>
+        <label>Selesai<input type="time" name="finish" value="10:00" required></label>
+        <button>Pesan</button>
+      </form>
+      <p role="status"></p>
+      <table><thead><tr><th>Jam</th><th>Kegiatan</th><th>Reservasi</th></tr></thead><tbody></tbody></table>
+    </div>
+  </template>
+  <template id="classifier">
+    <div class="demo classifier">
+      <h3>Klasifikasi topik teks</h3>
+      <p>Ubah teks untuk mencoba aturan kata kunci. Misalnya, gunakan kata “buku”, “sekolah”, “bitcoin”, atau “Web3”.</p>
+      <form>
+        <label>Teks masuk<textarea name="sample" rows="3" required maxlength="500">Petugas mencatat peminjaman buku di perpustakaan.</textarea></label>
+        <button>Proses teks</button>
+      </form>
+      <output aria-live="polite"></output>
+    </div>
+  </template>
+  <template id="results">
+    <div class="demo">
+      <h3>Uji beban lokal</h3>
+      <p>Pengujian dengan oha mengirim 50 permintaan ke server Mojo, 10 secara bersamaan.</p>
+      <dl>
+        <dt>Permintaan berhasil</dt><dd>50 dari 50</dd>
+        <dt>Waktu respons rata-rata</dt><dd>91,26 ms</dd>
+        <dt>Rentang waktu respons</dt><dd>16,83–111,81 ms</dd>
+        <dt>Laju pemrosesan</dt><dd>101,13 permintaan/detik</dd>
+        <dt>Durasi pengujian</dt><dd>494,37 ms</dd>
+      </dl>
+    </div>
+  </template>
+</body>
 </html>
